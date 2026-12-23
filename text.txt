@@ -1,0 +1,2 @@
+docker build -t devops-2 .
+docker run -p 10001:10001 --name devops-2 devops-2:latest
